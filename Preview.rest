@@ -47,6 +47,11 @@ BLUFI 配网的配置 Station 包含广播、连接、服务发现、协商共�
 2. 进行对称加密和解密时，加密和解密前后的数据长度必须一致，支持原地加密和解密。
 
 配网流程图请参考下图：
+-----------------
+.. figure:: ../../Docs/Figure1.png
+    :align: center
+    :alt: Development of applications for ESP32
+    :figclass: align-center
 
 BLUFI 传输格式
 =============
